@@ -106,7 +106,7 @@ Test counts are not part of the committed evidence, so none is shown here; run `
 - **Quarantined bricks** (listed above) are unsafe or stubs. They are hidden from the default catalog and from the MCP `list_bricks` answer (story 0.11) and must not be used.
 - **Studio deploys** go through the real Cloudflare REST client ([docs/live-deploy.md](docs/live-deploy.md)), but they have been proved only by scripted live runs on a test account. There is no hosted Studio.
 - **Restore** of a D1 database has only been drilled against a fake Cloudflare.
-- **The MCP endpoint and the self-correction evaluation** have been measured with scripted sessions, not with a language model.
+- **The MCP endpoint and the self-correction evaluation** have been measured with scripted sessions, not with a language model. That is what the committed evidence (`evidence/mcp-self-correction-eval.json`, `evidence/mcp-token-budget.json`) comes from. A [real-model benchmark](docs/benchmark.md) exists, in which a model builds an app through MCP alone and deploys it, but its briefs and results are private and are not published in this repository.
 - **Live evidence** comes from single runs on one day; see the live-evidence table for dates and staleness.
 
 The full list of known risks, and the stories that fix them, is in the [threat model](docs/threat-model.md).
